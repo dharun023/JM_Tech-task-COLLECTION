@@ -1,0 +1,43 @@
+.task5{
+        h1 {
+      background-color: black;
+      color: white;
+      margin: 10px;
+      padding-left: 20px;
+    }
+
+}
+.task6{
+    div {
+      height: 300px;
+      width: 200px;
+      background-color: black;
+      color: white;
+      border-radius: 15px;
+      padding: 20px 10px;
+    }
+
+}
+.task7{
+    .box {
+      height: 200px;
+      width: 200px;
+      display: inline-block;
+    }
+    .box1 {
+      background-color: red;
+    }
+    .box2 {
+      background-color: black;
+    }
+    .box3 {
+      background-color: yellow;
+    }
+
+}
+.task8 {div {
+      border: 5px solid purple;
+      padding: 20px;
+    }
+}
+
